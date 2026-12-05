@@ -5,6 +5,7 @@ import { AppService } from './app.service.js';
 import { UsersModule } from './modules/users/users.module.js';
 import { ProductsModule } from './modules/products/products.module.js';
 import { OrdersModule } from './modules/orders/orders.module.js';
+import { BooksModule } from './modules/books/books.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -21,6 +22,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     UsersModule,
     ProductsModule,
     OrdersModule,
+    BooksModule,
   ],
   controllers: [AppController],
   providers: [AppService],
